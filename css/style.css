@@ -10,27 +10,41 @@ header{
     background-color: black;
 }
 
+.logo-img{
+    margin: 30px;
+}
+
 h1{
     font-style: italic;
     font-family: Montserrat;
     font-size: 50px;
+    text-shadow: 1px 2px 5px #100123;
 }
 
-h2{
+.intro{
     color: #ff6a00;
+    text-shadow: 2px 2px 5px #100123;
+}
+
+#introduction{
+    padding-top: 120px;
+    padding-bottom: 120px;
+    margin-bottom: 50px;
+    background-image: url(/assets/Choregraphie_nocturne_sous_neons_violets.png);
 }
 
 .tarif-titre{
     text-shadow: 1px 0px 5px white;
 }
 
-main{
+#main1{
     text-align: center;
-    margin-top: 120px;
+   
 }
 
 #btn{
     margin-top: 60px;
+    margin-bottom: 80px;
 }
 
 #bouton{
@@ -40,15 +54,27 @@ main{
     border-radius: 40px;
     background-color: #ff6a00;
     color: black;
+    box-shadow: 1px 2px 5px #100123;
 }
 
-#bouton::hover{
 
+.titre-discipline{
+    margin: 35px;
+}
+
+.infos-content{
+    height: 180px;
+    width: 500px;
+    padding: 30px;
+    background-color: #2d2438;
+    border-radius: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
 }
 
 .section-infos{
-    padding: 80px;
-    background-color: #2d2438;
+    display: flex;
+    justify-content: center;
 }
 
 .infos{
@@ -56,19 +82,49 @@ main{
     padding-left: 0;
     list-style: none;
     text-align: center;
+    font-size: 18px;
 }
 
-li ul {
+.infos ul {
     padding-left: 0;
     margin-left: 0;
+    margin-top: 0;
 }
 
-footer{
+.disciplines{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.afro{
+    background-color: #2d2438;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.jazz{
+    background-color: #2d2438;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.heels{
+    background-color: #2d2438;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+h4{
+    text-shadow: 1px 1px #100123;
+}
+
+#footer1{
     padding-top: 100px;
     text-align: center;
 }
 
-271 379
 
 #admin{
     text-decoration: none;
