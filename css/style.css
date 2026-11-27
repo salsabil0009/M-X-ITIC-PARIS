@@ -14,40 +14,57 @@ header{
     margin: 30px;
 }
 
-h1{
+.main-title{
     font-style: italic;
-    font-family: Montserrat;
+    font-size: 70px;
+    text-shadow: 1px 2px 5px #100123;
+    font-style: italic;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;   
+    padding-left: 130px;
+}
+
+.accroche{
     font-size: 50px;
     text-shadow: 1px 2px 5px #100123;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding-left: 130px;
+    color: #ff6a00;
 }
 
 .intro{
-    color: #ff6a00;
+    padding-left: 130px;
+    color: white;
     text-shadow: 2px 2px 5px #100123;
 }
 
 #introduction{
     padding-top: 120px;
-    padding-bottom: 120px;
-    margin-bottom: 50px;
+    padding-bottom: 70px;
+    margin-bottom: 70px;
     background-image: url(/assets/Choregraphie_nocturne_sous_neons_violets.png);
 }
 
 .tarif-titre{
-    text-shadow: 1px 0px 5px white;
+    padding-left: 130px;
+    font-size: 23px; 
 }
 
 #main1{
-    text-align: center;
-   
+    text-align: left;
 }
 
 #btn{
     margin-top: 60px;
     margin-bottom: 80px;
+    padding-left: 130px;
 }
 
 #bouton{
+    position: relative;
+    overflow: hidden;
     text-decoration: none;
     padding: 20px;
     font-weight: bold;
@@ -55,16 +72,42 @@ h1{
     background-color: #ff6a00;
     color: black;
     box-shadow: 1px 2px 5px #100123;
+    display: inline-block;
 }
 
+#bouton::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.4),
+        transparent
+    );
+    transition: 0.6s;
+}
+
+#bouton:hover::before{
+    left: 120%;
+}
 
 .titre-discipline{
     margin: 35px;
+    font-style: italic;
+    text-align: center;
+    font-size: 40px;
+    text-shadow: 1px 2px 5px #100123;
+    font-weight: 800;
 }
 
 .infos-content{
-    height: 180px;
-    width: 500px;
+    max-width: 500px;
+    width: 100%;
+    min-height: 180px;
     padding: 30px;
     background-color: #2d2438;
     border-radius: 15px;
@@ -93,31 +136,89 @@ h1{
 
 .disciplines{
     display: flex;
+    justify-content: center;
     margin-top: 20px;
-    justify-content: space-around;
-    gap: 20px;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
 .afro{
-    background-color: #2d2438;
-    border-radius: 20px;
-    padding: 20px;
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url(/assets/afro-dance.png);
+    
 }
 
 .jazz{
-    background-color: #2d2438;
-    border-radius: 20px;
-    padding: 20px;
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url(/assets/jazz.png);
 }
 
 .heels{
-    background-color: #2d2438;
-    border-radius: 20px;
-    padding: 20px;
+    background-image: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url(/assets/heels.png);
+
 }
 
-h4{
-    text-shadow: 1px 1px #100123;
+.afro,
+.jazz,
+.heels{
+    width: 320px;
+    height: 460px;
+    border-radius: 10px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.afro:hover,
+.jazz:hover,
+.heels:hover{
+    transform: scale(1.03);    
+}
+
+.afro::before,
+.jazz::before,
+.heels::before{
+    content: "";
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    border-radius: inherit;
+}
+
+.afro h4,
+.jazz h4,
+.heels h4{
+    width: 100%;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.afro p,
+.jazz p,
+.heels p{
+    width: 100%;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 0;
 }
 
 #footer1{
@@ -125,7 +226,170 @@ h4{
     text-align: center;
 }
 
+#footer1 a{
+    text-decoration: none;
+    color: white;
+}
 
 #admin{
     text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#titre3 h1{
+    font-style: italic;
+    font-size: 80px;
+    text-shadow: 1px 2px 5px #100123;
+    font-style: italic;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding-left: 130px;
+}
+
+#regles h3 {
+    padding-left: 360px;
+    margin-bottom: 100px ;
+    margin-top: 100px;
+    text-align: left;
+    letter-spacing: 0.040em;   
+
+}
+
+@media screen and (max-width: 1024px) {
+
+    .main-title,
+    .accroche,
+    .intro,
+    .tarif-titre,
+    #btn {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .main-title {
+        font-size: 50px;
+    }
+
+    .accroche {
+        font-size: 35px;
+    }
+
+    .disciplines {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .infos-content {
+        width: 80%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo-img {
+        margin: 20px auto;
+        display: block;
+    }
+
+    #introduction {
+        padding-top: 60px;
+        padding-bottom: 60px;
+        text-align: center;
+    }
+
+    .main-title,
+    .accroche,
+    .intro,
+    .tarif-titre,
+    #btn {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .main-title {
+        font-size: 36px;
+    }
+
+    .accroche {
+        font-size: 24px;
+    }
+
+    .intro {
+        font-size: 18px;
+    }
+
+    .tarif-titre {
+        font-size: 20px;
+    }
+
+    .section-infos {
+        padding: 20px;
+    }
+
+    .infos-content {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .disciplines {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .afro,
+    .jazz,
+    .heels {
+        width: 90%;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    #bouton {
+        display: block;
+        text-align: center;
+        max-width: 250px;
+        margin: auto;
+    }
+
+    footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .main-title {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .accroche {
+        font-size: 20px;
+    }
+
+    .intro {
+        font-size: 16px;
+    }
+
+    .infos {
+        font-size: 16px;
+    }
+
+    #bouton {
+        padding: 15px;
+        font-size: 14px;
+    }
 }
